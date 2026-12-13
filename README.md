@@ -14,5 +14,3 @@ Konstrukcja spełnia wymagania regulaminowe kategorii MiniSumo (wymiary $\le 100
 └── electronics/
     ├── kicad/           # Pliki źródłowe projektu PCB (KiCad)
     ├── gerber/          # Pliki produkcyjne Gerber oraz wierceń
-    ├── schematic.pdf    # Schemat ideowy w formacie PDF
-    └── bom.csv          # Wykaz elementów (Bill of Materials)
