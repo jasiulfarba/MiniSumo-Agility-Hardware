@@ -1,0 +1,358 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "655ca9b5-046f-4be1-9328-895187db65b7")
+	(paper "A4")
+	(lib_symbols)
+	(bus_entry
+		(at 146.05 68.58)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "0423443c-e393-4b93-a7d0-4b6604d78263")
+	)
+	(bus_entry
+		(at 143.51 55.88)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "16381d47-145d-4193-91d3-e749c8d078be")
+	)
+	(bus_entry
+		(at 143.51 68.58)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "ac38186c-a5bf-4e45-8db6-ca514f8a0a65")
+	)
+	(bus_entry
+		(at 146.05 55.88)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "d7cb3a04-e290-4c23-9159-9f20cbe32492")
+	)
+	(wire
+		(pts
+			(xy 148.59 62.23) (xy 148.59 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "0704679a-c302-476b-b209-20135349cd3c")
+	)
+	(wire
+		(pts
+			(xy 146.05 59.69) (xy 146.05 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "12217d08-ff60-4bdb-96fa-26fd6def7db0")
+	)
+	(bus
+		(pts
+			(xy 128.27 55.88) (xy 146.05 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "18d56368-3de9-4048-980c-5d37a4eacd05")
+	)
+	(wire
+		(pts
+			(xy 148.59 62.23) (xy 156.21 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "2ca8e234-40ed-4849-90b8-8905288bad42")
+	)
+	(wire
+		(pts
+			(xy 146.05 46.99) (xy 146.05 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "37ad26f2-c820-4766-8aa6-75248afe8e32")
+	)
+	(wire
+		(pts
+			(xy 148.59 49.53) (xy 148.59 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "6409cf5a-906e-4efc-a270-2fd0c31ad29e")
+	)
+	(wire
+		(pts
+			(xy 146.05 46.99) (xy 156.21 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "98372b60-3545-464d-994f-820a654379cc")
+	)
+	(wire
+		(pts
+			(xy 146.05 59.69) (xy 156.21 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "a5ee91af-df22-45e6-b93a-1ba2edfa6866")
+	)
+	(wire
+		(pts
+			(xy 148.59 49.53) (xy 156.21 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "aeceac86-48c8-4814-9ccf-fc4726e81f34")
+	)
+	(bus
+		(pts
+			(xy 128.27 68.58) (xy 146.05 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 132 132 132 1)
+		)
+		(uuid "bdd97f7c-5e74-4119-9a9d-4bece10a404e")
+	)
+	(label "AIN2"
+		(at 149.86 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c179c60-604f-4b21-b957-a16021a03d4f")
+	)
+	(label "BIN2"
+		(at 151.13 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3fd4868-b95d-4592-a6cd-2de430389e3e")
+	)
+	(label "AIN1"
+		(at 149.86 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cab8bae2-61a0-4571-9d3b-c8adbb473fa0")
+	)
+	(label "BIN1"
+		(at 151.13 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e49999f5-c822-44ba-9e3c-ad99029c6432")
+	)
+	(hierarchical_label "AIN[1..2]"
+		(shape input)
+		(at 128.27 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 132 132 1)
+			)
+			(justify right)
+		)
+		(uuid "2e6fe9c8-8a14-4c32-b1c6-cf8e80cb77d7")
+	)
+	(hierarchical_label "BIN[1..2]"
+		(shape input)
+		(at 128.27 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 132 132 1)
+			)
+			(justify right)
+		)
+		(uuid "e6692f2c-c317-4015-9d28-e042c0013fb3")
+	)
+	(sheet
+		(at 156.21 45.72)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6bf155d4-fa20-4cd8-bf07-d2f7805ce73a")
+		(property "Sheetname" "Motor1"
+			(at 156.21 45.0084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Motor1.kicad_sch"
+			(at 156.21 51.3846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN1" input
+			(at 156.21 46.99 180)
+			(uuid "398cf104-a65c-41ab-975d-c272e6b0b6af")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 132 132 132 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN2" input
+			(at 156.21 49.53 180)
+			(uuid "9a974920-20f5-4b59-84ba-b05c50bec6c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 132 132 132 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "mainboard"
+				(path "/42460534-7815-41d0-b05b-ce96a577ba90/e2aa84b9-d6d9-4b2f-9343-ebfa8f6e17a3"
+					(page "20")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 156.21 58.42)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c7455a1b-27c1-4ff4-923c-35c409262c50")
+		(property "Sheetname" "Motor2"
+			(at 156.21 57.7084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Motor1.kicad_sch"
+			(at 156.21 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN1" input
+			(at 156.21 59.69 180)
+			(uuid "7325ae91-ee19-448a-8fb0-50a22d45b717")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 132 132 132 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN2" input
+			(at 156.21 62.23 180)
+			(uuid "10fd4093-aa11-436d-8638-094866f2ab9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 132 132 132 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "mainboard"
+				(path "/42460534-7815-41d0-b05b-ce96a577ba90/e2aa84b9-d6d9-4b2f-9343-ebfa8f6e17a3"
+					(page "21")
+				)
+			)
+		)
+	)
+)
